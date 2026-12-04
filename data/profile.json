@@ -1,133 +1,190 @@
 {
-  "site": {
-    "domain": "dailoc.dev",
-    "accent": "#7B61FF",
-    "timezone": "Asia/Ho_Chi_Minh",
-    "status": "Sẵn sàng kết nối"
+ "site": {
+  "domain": "dailoc.dev",
+  "accent": "#7B61FF",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "status": "Sẵn sàng kết nối"
+ },
+ "profile": {
+  "fullName": "Nguyễn Đức Đại Lộc",
+  "shortName": "Đại Lộc",
+  "initial": "L",
+  "avatar": "",
+  "title": "Software Developer",
+  "company": "Moma Solutions",
+  "location": "Lâm Đồng · GMT+7",
+  "bio": "Lập trình viên tại Moma Solutions, phát triển đa mảng — web, ERP doanh nghiệp và sản phẩm ứng dụng AI — với trọng tâm là Moma Portal, cổng trung tâm của hệ sinh thái dịch vụ Moma.",
+  "cvUrl": ""
+ },
+ "currentFocus": {
+  "label": "Đang phụ trách",
+  "title": "Moma Portal",
+  "subtitle": "my.momasolutions.vn · cổng trung tâm dịch vụ khách hàng, tích hợp ví xu và mua API"
+ },
+ "coding": {
+  "label": "JavaScript",
+  "lines": [
+   "fetch('profile.json')",
+   "  .then(r => r.json())",
+   "  .then(render);"
+  ]
+ },
+ "personalProjects": [
+  {
+   "name": "GenZ Story",
+   "mark": "GZ",
+   "icon": "book",
+   "color": "#FF8FB8",
+   "description": "Game kể chuyện về hành trình của một GenZ từ thời đại học đến lúc tìm việc làm. Mỗi lựa chọn mở ra một nhánh rẽ khác nhau — không có lựa chọn nào đúng hoàn toàn, hãy chọn để bản thân không phải hối tiếc. Thông điệp: “Cơ hội sẽ không đến nếu chúng ta đánh mất hi vọng”.",
+   "tags": [
+    "PWA",
+    "Game tương tác",
+    "Nhiều kết thúc"
+   ],
+   "link": "",
+   "note": "Hiện đang đóng · Repo công ty"
   },
-  "profile": {
-    "fullName": "Nguyễn Đức Đại Lộc",
-    "shortName": "Đại Lộc",
-    "initial": "L",
-    "avatar": "",
-    "title": "Software Developer",
-    "company": "Moma Solutions",
-    "location": "Lâm Đồng · GMT+7",
-    "bio": "Lập trình viên tại Moma Solutions, phát triển đa mảng — web, ERP doanh nghiệp và sản phẩm ứng dụng AI — với trọng tâm là Moma Portal, cổng trung tâm của hệ sinh thái dịch vụ Moma.",
-    "cvUrl": ""
+  {
+   "name": "Cờ Vua vs Cờ Tướng",
+   "mark": "CV",
+   "icon": "crown",
+   "color": "#9E2B25",
+   "description": "Dự án cá nhân từ một ý tưởng bất chợt khá độc đáo: hai bộ cờ đối đầu trên cùng một bàn cờ, giữ nguyên toàn bộ nước đi và bản sắc của từng quân — sự cân bằng được tạo ra bằng luật bổ trợ, không bằng cách sửa luật đi.",
+   "tags": [
+    "Game chiến thuật",
+    "Chơi online 2 người"
+   ],
+   "link": "https://dloc03.github.io/co-vua-vs-co-tuong/",
+   "linkText": "Chơi ngay",
+   "repo": "https://github.com/DLoc03/co-vua-vs-co-tuong",
+   "repoText": "Mã nguồn"
   },
-  "currentFocus": {
-    "label": "Đang phụ trách",
-    "title": "Moma Portal",
-    "subtitle": "my.momasolutions.vn · cổng trung tâm dịch vụ khách hàng, tích hợp ví xu và mua API"
-  },
-  "coding": {
-    "label": "JavaScript",
-    "lines": ["fetch('profile.json')", "  .then(r => r.json())", "  .then(render);"]
-  },
-  "personalProjects": [
-    {
-      "name": "GenZ Story",
-      "mark": "GZ",
-      "icon": "book",
-      "color": "#FF8FB8",
-      "description": "Game kể chuyện về hành trình của một GenZ từ thời đại học đến lúc tìm việc làm. Mỗi lựa chọn mở ra một nhánh rẽ khác nhau — không có lựa chọn nào đúng hoàn toàn, hãy chọn để bản thân không phải hối tiếc. Thông điệp: “Cơ hội sẽ không đến nếu chúng ta đánh mất hi vọng”.",
-      "tags": ["PWA", "Game tương tác", "Nhiều kết thúc"],
-      "link": "",
-      "note": "Hiện đang đóng · Repo công ty"
-    },
-    {
-      "name": "Cờ Vua vs Cờ Tướng",
-      "mark": "CV",
-      "icon": "crown",
-      "color": "#9E2B25",
-      "description": "Dự án cá nhân từ một ý tưởng bất chợt khá độc đáo: hai bộ cờ đối đầu trên cùng một bàn cờ, giữ nguyên toàn bộ nước đi và bản sắc của từng quân — sự cân bằng được tạo ra bằng luật bổ trợ, không bằng cách sửa luật đi.",
-      "tags": ["Game chiến thuật", "Chơi online 2 người"],
-      "link": "https://dloc03.github.io/co-vua-vs-co-tuong/",
-      "linkText": "Chơi ngay",
-      "repo": "https://github.com/DLoc03/co-vua-vs-co-tuong",
-      "repoText": "Mã nguồn"
-    }
-  ],
-  "skills": ["JavaScript", "Perfex CRM", "MySQL", "Git", "API Integration", "Phân tích yêu cầu", "E2E Testing", "Vibe Coding"],
-  "hobbies": ["Nghe nhạc", "Bạc Xỉu Đá", "Mèo", "Làm việc ở quán cà phê", "Chơi game", "Ngủ", "Phim Kinh Dị", "Thích đi Đà Lạt"],
-  "experience": [
-    {
-      "role": "Software Developer",
-      "org": "Moma Solutions",
-      "link": "https://momasolutions.vn/",
-      "time": "8/2026 – nay",
-      "current": true,
-      "desc": "Phát triển Moma Portal — cổng trung tâm dịch vụ khách hàng tích hợp ví xu và mua API — cùng các module ERP trên nền Perfex CRM cho doanh nghiệp (tiêu biểu: quản lý dự án cho NTH Auto) và Moma Media Studio, nền tảng tạo ảnh, video AI theo kịch bản."
-    },
-    {
-      "role": "Software Engineer",
-      "org": "Suri Technologies",
-      "link": "https://suritechs.com/",
-      "time": "6/2025 – 7/2026",
-      "current": false,
-      "desc": "Phụ trách trọn vòng đời dự án khách hàng — từ phân tích yêu cầu, thiết kế hệ thống, UX/UI đến lập trình Web & App — kiêm quản lý dự án và dẫn dắt team phát triển."
-    },
-    {
-      "role": "Internship",
-      "org": "Titan Technology",
-      "link": "https://titancorpvn.com/",
-      "time": "3/2025 – 5/2025",
-      "current": false,
-      "desc": "Góp phần triển khai website tích hợp Chatbot AI và xây dựng công cụ CMS quản trị nội dung cho khách hàng doanh nghiệp."
-    }
-  ],
-  "projects": [
-    {
-      "name": "Moma Portal",
-      "mark": "P",
-      "icon": "globe",
-      "color": "#7B61FF",
-      "description": "Cổng khách hàng, ví xu, quản lý đơn",
-      "tags": ["PHP", "Portal"],
-      "link": "https://my.momasolutions.vn",
-      "image": "",
-      "featured": true
-    },
-    {
-      "name": "Module Quản lý Project",
-      "mark": "PM",
-      "icon": "clipboard",
-      "color": "#0A84FF",
-      "description": "ERP Perfex cho khách doanh nghiệp NTH Auto",
-      "tags": ["Perfex CRM", "ERP"],
-      "link": "",
-      "image": "",
-      "featured": true
-    },
-    {
-      "name": "Moma Media Studio",
-      "mark": "MS",
-      "icon": "image",
-      "color": "#FF6482",
-      "description": "Studio tạo ảnh và video AI theo kịch bản",
-      "tags": ["AI", "Media"],
-      "link": "https://media.momasolutions.vn/app",
-      "image": "",
-      "featured": true
-    },
-    {
-      "name": "Thọ Vô lăng",
-      "mark": "TV",
-      "icon": "car",
-      "color": "#FF9F0A",
-      "description": "Hệ sinh thái dịch vụ xe và lái hộ taxi riêng",
-      "tags": ["Web App", "Dịch vụ xe"],
-      "link": "https://thoauto.momasolutions.vn/",
-      "image": "",
-      "featured": true
-    }
-  ],
-  "contact": {
-    "email": "locn9730@gmail.com",
-    "phone": "",
-    "linkedin": "https://www.linkedin.com/in/locnguyen1502",
-    "github": "https://github.com/DLoc03",
-    "blog": "https://dloc03.github.io/bac-xiu-lab/"
+  {
+   "name": "Beastmorph — Cờ Thú Biến Hình",
+   "mark": "BM",
+   "icon": "",
+   "color": "#06B6D4",
+   "description": "Cờ thú mở rộng trên bàn 9×11: thú ăn quân tích năng lượng để biến hình thành quân cờ vua, cờ tướng, shogi và cờ đam; tích linh khí để triệu hồi 6 thần thú huyền thoại — Rồng phun lửa, Phượng hoàng hồi sinh, Rùa bảo vệ tuyệt đối. Chơi với máy 3 mức độ hoặc 2 người cùng máy, có nhạc nền, chơi tốt trên điện thoại.",
+   "tags": [
+    "Game chiến thuật",
+    "TypeScript",
+    "Bot AI"
+   ],
+   "link": "https://dloc03.github.io/beastmorph-chess/",
+   "linkText": "Chơi ngay",
+   "repo": "https://github.com/DLoc03/beastmorph-chess",
+   "repoText": "Mã nguồn"
   }
+ ],
+ "skills": [
+  "JavaScript",
+  "Perfex CRM",
+  "MySQL",
+  "Git",
+  "API Integration",
+  "Phân tích yêu cầu",
+  "E2E Testing",
+  "Vibe Coding"
+ ],
+ "hobbies": [
+  "Nghe nhạc",
+  "Bạc Xỉu Đá",
+  "Mèo",
+  "Làm việc ở quán cà phê",
+  "Chơi game",
+  "Ngủ",
+  "Phim Kinh Dị",
+  "Thích đi Đà Lạt"
+ ],
+ "experience": [
+  {
+   "role": "Software Developer",
+   "org": "Moma Solutions",
+   "link": "https://momasolutions.vn/",
+   "time": "8/2026 – nay",
+   "current": true,
+   "desc": "Phát triển Moma Portal — cổng trung tâm dịch vụ khách hàng tích hợp ví xu và mua API — cùng các module ERP trên nền Perfex CRM cho doanh nghiệp (tiêu biểu: quản lý dự án cho NTH Auto) và Moma Media Studio, nền tảng tạo ảnh, video AI theo kịch bản."
+  },
+  {
+   "role": "Software Engineer",
+   "org": "Suri Technologies",
+   "link": "https://suritechs.com/",
+   "time": "6/2025 – 7/2026",
+   "current": false,
+   "desc": "Phụ trách trọn vòng đời dự án khách hàng — từ phân tích yêu cầu, thiết kế hệ thống, UX/UI đến lập trình Web & App — kiêm quản lý dự án và dẫn dắt team phát triển."
+  },
+  {
+   "role": "Internship",
+   "org": "Titan Technology",
+   "link": "https://titancorpvn.com/",
+   "time": "3/2025 – 5/2025",
+   "current": false,
+   "desc": "Góp phần triển khai website tích hợp Chatbot AI và xây dựng công cụ CMS quản trị nội dung cho khách hàng doanh nghiệp."
+  }
+ ],
+ "projects": [
+  {
+   "name": "Moma Portal",
+   "mark": "P",
+   "icon": "globe",
+   "color": "#7B61FF",
+   "description": "Cổng khách hàng, ví xu, quản lý đơn",
+   "tags": [
+    "PHP",
+    "Portal"
+   ],
+   "link": "https://my.momasolutions.vn",
+   "image": "",
+   "featured": true
+  },
+  {
+   "name": "Module Quản lý Project",
+   "mark": "PM",
+   "icon": "clipboard",
+   "color": "#0A84FF",
+   "description": "ERP Perfex cho khách doanh nghiệp NTH Auto",
+   "tags": [
+    "Perfex CRM",
+    "ERP"
+   ],
+   "link": "",
+   "image": "",
+   "featured": true
+  },
+  {
+   "name": "Moma Media Studio",
+   "mark": "MS",
+   "icon": "image",
+   "color": "#FF6482",
+   "description": "Studio tạo ảnh và video AI theo kịch bản",
+   "tags": [
+    "AI",
+    "Media"
+   ],
+   "link": "https://media.momasolutions.vn/app",
+   "image": "",
+   "featured": true
+  },
+  {
+   "name": "Thọ Vô lăng",
+   "mark": "TV",
+   "icon": "car",
+   "color": "#FF9F0A",
+   "description": "Hệ sinh thái dịch vụ xe và lái hộ taxi riêng",
+   "tags": [
+    "Web App",
+    "Dịch vụ xe"
+   ],
+   "link": "https://thoauto.momasolutions.vn/",
+   "image": "",
+   "featured": true
+  }
+ ],
+ "contact": {
+  "email": "locn9730@gmail.com",
+  "phone": "",
+  "linkedin": "https://www.linkedin.com/in/locnguyen1502",
+  "github": "https://github.com/DLoc03",
+  "blog": "https://dloc03.github.io/bac-xiu-lab/"
+ }
 }
