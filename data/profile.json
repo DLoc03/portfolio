@@ -31,6 +31,20 @@
  },
  "personalProjects": [
   {
+   "name": "Brewbase — Agency & Client Management SaaS",
+   "mark": "BB",
+   "icon": "",
+   "color": "#B45309",
+   "description": "Nền tảng SaaS quản lý toàn diện cho agency: CRM, khách hàng, dự án và công việc, cổng khách hàng duyệt và nhận bàn giao, hoá đơn, ghi giờ và sức chứa đội ngũ. Đã đạt mốc MVP ở bản 1.4.0, hiện đang triển khai giai đoạn BI — phân tích lợi nhuận, dòng tiền, năng suất và sức chứa — cùng các đợt cải tiến tiếp theo. Song ngữ Anh – Việt, phân quyền theo vai trò, nhiều agency dùng chung một hệ thống.",
+   "tags": [
+    "SaaS",
+    "Laravel",
+    "Next.js"
+   ],
+   "link": "https://github.com/DLoc03/agency-client-management-saas",
+   "linkText": "Mã nguồn"
+  },
+  {
    "name": "GenZ Story",
    "mark": "GZ",
    "icon": "book",
