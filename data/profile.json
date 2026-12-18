@@ -35,7 +35,7 @@
    "mark": "BB",
    "icon": "",
    "color": "#B45309",
-   "description": "Nền tảng SaaS quản lý toàn diện cho agency: CRM, khách hàng, dự án và công việc, cổng khách hàng duyệt và nhận bàn giao, hoá đơn, ghi giờ và sức chứa đội ngũ. Đã đạt mốc MVP ở bản 1.4.0, hiện đang triển khai giai đoạn BI — phân tích lợi nhuận, dòng tiền, năng suất và sức chứa — cùng các đợt cải tiến tiếp theo. Song ngữ Anh – Việt, phân quyền theo vai trò, nhiều agency dùng chung một hệ thống.",
+   "description": "Nền tảng SaaS quản lý toàn diện cho agency: CRM, khách hàng, dự án và công việc, cổng khách hàng duyệt và nhận bàn giao, hoá đơn, ghi giờ và sức chứa đội ngũ. Đã phát hành bản 1.5.0 với giai đoạn BI hoàn chỉnh — phân tích lợi nhuận, dòng tiền, năng suất, sức chứa và vận hành phê duyệt. Song ngữ Anh – Việt, phân quyền theo vai trò, nhiều agency dùng chung một hệ thống.",
    "tags": [
     "SaaS",
     "Laravel",
@@ -78,7 +78,7 @@
    "mark": "BM",
    "icon": "",
    "color": "#06B6D4",
-   "description": "Cờ thú mở rộng trên bàn 9×11: thú ăn quân tích năng lượng để biến hình thành quân cờ vua, cờ tướng, shogi và cờ đam; tích linh khí để triệu hồi 6 thần thú huyền thoại — Rồng phun lửa, Phượng hoàng hồi sinh, Rùa bảo vệ tuyệt đối. Chơi với máy 3 mức độ hoặc 2 người cùng máy, có nhạc nền, chơi tốt trên điện thoại.",
+   "description": "Cờ thú biến hình với hai chế độ: Beastmorph trên bàn 9×11 cho ván nhanh và Thần Thoại trên bàn 13×13 cho ván dài. Thú ăn quân tích năng lượng để biến hình thành quân cờ vua, cờ tướng, shogi và cờ đam; tích linh khí để triệu hồi 17 thần thoại — từ Rồng phun lửa, Phượng Hoàng hồi sinh đến Pesta gieo dịch bệnh và Đế Giang hỗn độn không ai thao túng được. Chơi với máy 4 mức độ tới Cao thủ, 2 người cùng máy hoặc online, có nhạc nền và hiệu ứng, chơi tốt trên điện thoại.",
    "tags": [
     "Game chiến thuật",
     "TypeScript",
