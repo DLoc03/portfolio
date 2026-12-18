@@ -45,6 +45,22 @@
    "linkText": "Mã nguồn"
   },
   {
+   "name": "Album Studio — Web & App Concepts",
+   "mark": "AS",
+   "icon": "",
+   "color": "#8B5CF6",
+   "description": "Album trưng bày các mẫu thiết kế web và app làm lúc rảnh để luyện UI/UX, sẵn sàng gửi khi có nhu cầu thiết kế. Mỗi mẫu là một concept hoàn chỉnh với hiệu ứng tương tác riêng, trải nhiều phong cách từ editorial tối đến app sáng màu, và album được bổ sung mẫu mới thường xuyên.",
+   "tags": [
+    "UI/UX",
+    "Thiết kế web",
+    "Mẫu tương tác"
+   ],
+   "link": "https://dloc03.github.io/web-app-album-portal-templates/",
+   "linkText": "Xem Album",
+   "repo": "https://github.com/DLoc03/web-app-album-portal-templates",
+   "repoText": "Mã nguồn"
+  },
+  {
    "name": "GenZ Story",
    "mark": "GZ",
    "icon": "book",
