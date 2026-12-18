@@ -325,7 +325,10 @@ body.menu-open #menu{clip-path:circle(150% at 60px 40px);visibility:visible;tran
 #chatChips button:hover{background:var(--orange);color:#fff}
 #chatChips button:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
 #chatForm{display:flex;align-items:flex-end;gap:10px;padding:12px 14px 14px;background:#fff;border-top:1.5px solid var(--line);flex:none}
-#chatInput{flex:1;border:1.5px solid var(--ink);border-radius:22px;padding:12px 16px;font-family:inherit;font-size:.95rem;font-weight:500;resize:none;max-height:104px;line-height:1.45;outline:none;background:#fff;color:var(--ink)}
+#chatInput{flex:1;min-width:0;border:1.5px solid var(--ink);border-radius:22px;padding:12px 16px;font-family:inherit;font-size:.95rem;font-weight:500;resize:none;min-height:48px;max-height:104px;line-height:1.45;outline:none;background:#fff;color:var(--ink);overflow-y:hidden;scrollbar-width:thin;scrollbar-color:rgba(22,18,14,.3) transparent}
+#chatInput::-webkit-scrollbar{width:5px}
+#chatInput::-webkit-scrollbar-thumb{background:rgba(22,18,14,.28);border-radius:99px}
+#chatInput::-webkit-scrollbar-track{background:transparent}
 #chatInput:focus{box-shadow:3px 3px 0 var(--orange)}
 #chatInput::placeholder{color:var(--grey)}
 #chatSend{width:48px;height:48px;flex:none;border-radius:50%;background:var(--orange);border:2px solid var(--ink);color:#fff;font-size:1.25rem;font-weight:800;box-shadow:3px 3px 0 var(--ink);display:flex;align-items:center;justify-content:center;transition:transform .15s,opacity .2s}
@@ -1162,6 +1165,7 @@ function setOpen(open){
   if (open) {
     fab.classList.add("seen");
     if (!greeted) { greeted = true; addMsg("bot", GREETING); }
+    autoGrow();
     scrollMsgs();
     if (finePointer) setTimeout(function(){ input.focus(); }, 320);
   }
@@ -1174,7 +1178,13 @@ document.addEventListener("keydown", function(e){
 
 function autoGrow(){
   input.style.height = "auto";
-  input.style.height = Math.min(input.scrollHeight, 104) + "px";
+  /* scrollHeight excludes the border; with border-box sizing the set
+     height must add it back or the text overflows by 3px and a stray
+     scrollbar appears even on a single line. */
+  var border = input.offsetHeight - input.clientHeight;
+  var needed = input.scrollHeight + border;
+  input.style.height = Math.min(needed, 104) + "px";
+  input.style.overflowY = needed > 104 ? "auto" : "hidden";
 }
 input.addEventListener("input", autoGrow);
 input.addEventListener("keydown", function(e){
